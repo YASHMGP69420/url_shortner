@@ -14,4 +14,4 @@ const urlSchema = new mongoose.Schema({
 },{timestamps:true});
 
 const url = mongoose.model('url',urlSchema)
-module.exports = URL
+module.exports = url
