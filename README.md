@@ -1,5 +1,7 @@
 # ZipLink - Modern URL Shortener
 
+**Live Demo**: [https://url-shortner-psi-gray.vercel.app/](https://url-shortner-psi-gray.vercel.app/)
+
 ZipLink is a lightweight, premium URL shortener web application. It features a stunning glassmorphism dark-themed user interface, instant URL generation, and server-side redirection.
 
 ## Features
