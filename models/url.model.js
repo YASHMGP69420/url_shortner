@@ -8,10 +8,10 @@ const urlSchema = new mongoose.Schema({
     },
     redirectUrl:{
         type:String,
+        unique:true,
         required:true
     },
-    visitHistory:[{ timeStamp: { type : Number } } ]
-},{timestamps:true});
+});
 
 const url = mongoose.model('url',urlSchema)
 module.exports = url
