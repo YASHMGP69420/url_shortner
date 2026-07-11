@@ -11,7 +11,9 @@ app.use("/url",urlRoute)
 
 connectDB()
 
-app.listen(port,()=>{console.log(`server started at port ${port}`);
-})
+if (!process.env.VERCEL) {
+    app.listen(port,()=>{console.log(`server started at port ${port}`);
+    })
+}
 
 module.exports = app;
